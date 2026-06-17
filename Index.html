@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Cristal de Eldoria</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="contenedor">
+
+    <h1>El Cristal de Eldoria</h1>
+
+    <div id="inicio">
+        <h2>Bienvenido</h2>
+
+        <p>Escribe tu nombre:</p>
+
+        <input type="text" id="nombre">
+
+        <button onclick="iniciarJuego()">
+            Comenzar aventura
+        </button>
+    </div>
+
+    <div id="panel" class="oculto">
+
+        <div class="estadisticas">
+            <p>Jugador: <span id="jugador"></span></p>
+            <p> Vidas: <span id="vidas">5</span></p>
+            <p> Puntos: <span id="puntos">0</span></p>
+            <p> Fragmentos: <span id="fragmentos">0</span></p>
+            <p> Inventario: <span id="inventario">Vacío</span></p>
+        </div>
+
+        <img id="imagen"
+        src="https://picsum.photos/700/400"
+        alt="escenario">
+
+        <div id="texto"></div>
+
+        <div id="opciones"></div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+<div class="barra-vida">
+    <div id="vidaActual"></div>
+</div>
+
+<button onclick="usarPocion()">
+Usar Poción
+</button>
+<div class="estadisticas"></div>
+
+</body>
+</html>
