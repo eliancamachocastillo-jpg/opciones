@@ -1,0 +1,167 @@
+body{
+    margin:0;
+    padding:0;
+    font-family: "Georgia", serif;
+    background-image: url("https://images.unsplash.com/photo-1518709268805-4e9042af2176");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color:#f5e6c8;
+}
+
+.contenedor{
+    width:85%;
+    max-width:1000px;
+    margin:30px auto;
+    padding:25px;
+    background:rgba(20, 15, 10, 0.9);
+    border:4px solid #8b6b2f;
+    border-radius:15px;
+    box-shadow:0 0 25px black;
+}
+
+h1{
+    text-align:center;
+    color:#d4af37;
+    font-size:3rem;
+    text-shadow:3px 3px 5px black;
+    margin-bottom:20px;
+}
+
+h2{
+    color:#e0c068;
+}
+
+.estadisticas{
+    background:rgba(70,50,20,0.8);
+    border:2px solid #c9a227;
+    border-radius:10px;
+    padding:15px;
+    margin-bottom:20px;
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:space-around;
+    font-weight:bold;
+}
+
+.estadisticas p{
+    margin:5px 15px;
+}
+
+img{
+    width:100%;
+    max-height:450px;
+    object-fit:cover;
+    border:5px solid #b8860b;
+    border-radius:12px;
+    box-shadow:0 0 15px black;
+}
+
+#texto{
+    background:rgba(245,222,179,0.1);
+    border:2px solid #8b6b2f;
+    border-radius:10px;
+    padding:20px;
+    margin-top:20px;
+    font-size:1.2rem;
+    line-height:1.6;
+}
+
+button{
+    background:linear-gradient(#b8860b,#7a5200);
+    color:white;
+    border:2px solid #e6c35c;
+    border-radius:8px;
+    padding:12px 25px;
+    margin:10px;
+    font-size:1rem;
+    cursor:pointer;
+    transition:0.3s;
+    font-weight:bold;
+    text-transform:uppercase;
+}
+
+button:hover{
+    transform:scale(1.08);
+    background:linear-gradient(#d4af37,#8b6508);
+    box-shadow:0 0 15px gold;
+}
+
+button:active{
+    transform:scale(0.95);
+}
+
+input{
+    width:250px;
+    padding:10px;
+    font-size:1rem;
+    border:2px solid #b8860b;
+    border-radius:8px;
+    background:#f5deb3;
+    color:black;
+}
+
+#inicio{
+    background:rgba(60,40,20,0.85);
+    border:3px solid #c9a227;
+    border-radius:12px;
+    padding:25px;
+}
+
+.oculto{
+    display:none;
+}
+
+#opciones{
+    margin-top:20px;
+}
+
+.final-bueno{
+    color:#7CFC00;
+    text-shadow:0 0 10px green;
+}
+
+.final-normal{
+    color:#FFD700;
+}
+
+.final-malo{
+    color:#ff4d4d;
+    text-shadow:0 0 10px darkred;
+}
+
+@media(max-width:768px){
+
+    h1{
+        font-size:2rem;
+    }
+
+    .estadisticas{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    button{
+        width:90%;
+    }
+    h1,h2{
+    font-family:'MedievalSharp', cursive;
+}
+
+.barra-vida{
+    width:100%;
+    height:25px;
+    background:#333;
+    border:2px solid gold;
+    border-radius:20px;
+    overflow:hidden;
+    margin-bottom:20px;
+}
+
+#vidaActual{
+    width:100%;
+    height:100%;
+    background:limegreen;
+    transition:0.5s;
+}
+}
